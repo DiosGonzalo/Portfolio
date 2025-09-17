@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gonzalo Dios | Perfil Profesional</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --background-color: #f4f7f9;
+            --card-color: #ffffff;
+            --text-dark: #2c3e50;
+            --text-light: #555;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            background-color: var(--card-color);
+            padding: 40px 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 900px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--accent-color);
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin: 0;
+            font-size: 3em;
+        }
+
+        header p {
+            color: var(--text-light);
+            font-size: 1.1em;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+        }
+
+        .section-content {
+            margin-bottom: 30px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-category {
+            background-color: var(--background-color);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .skill-category h3 {
+            color: var(--secondary-color);
+            font-weight: 500;
+            margin-top: 0;
+            font-size: 1.3em;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            color: var(--text-light);
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-item h4 {
+            font-size: 1.1em;
+            color: var(--secondary-color);
+            margin: 0;
+        }
+
+        .project-item {
+            margin-bottom: 20px;
+        }
+
+        .project-item h4 {
+            font-size: 1.1em;
+            color: var(--secondary-color);
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .cv-container {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .cv-container {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 2.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <header>
+        <h1>Gonzalo Dios</h1>
+        <p>Desarrollador Web Full Stack | Especialista en Tecnologías Móviles</p>
+        <img src="../Nueva carpeta/cf50f4064d9309582e9f5f8f2a2978dd.webp" alt="">
+    </header>
+
+    <section class="section-content">
+        <h2 class="section-title">Perfil Profesional</h2>
+        <p>
+            Estudiante de <strong>2º de Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> con un enfoque práctico en el desarrollo de aplicaciones web y móviles. Poseo una base sólida en múltiples lenguajes de programación y frameworks modernos. Busco aplicar mis habilidades en entornos de desarrollo desafiantes para seguir creciendo profesionalmente. Soy proactivo, con gran capacidad de aprendizaje y experiencia previa en entornos de trabajo reales.
+        </p>
+    </section>
+
+    <section class="section-content">
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Lenguajes de Programación</h3>
+                <ul>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                    <li>HTML5 & CSS3</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Frameworks & Librerías</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Expo</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Bases de Datos</h3>
+                <ul>
+                    <li>Firebase</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-content">
+        <h2 class="section-title">Experiencia Laboral</h2>
+        <div class="experience-item">
+            <h4>Desarrollador Web - Empresa 1</h4>
+            <p><strong>(1 mes)</strong> - Contribuí al desarrollo y mantenimiento de aplicaciones web, trabajando en el frontend y backend para optimizar funcionalidades y la experiencia del usuario.</p>
+        </div>
+        <div class="experience-item">
+            <h4>Desarrollador Web - Empresa 2</h4>
+            <p><strong>(3 meses)</strong> - Participé en un equipo de desarrollo para la creación de nuevas características y la corrección de errores en proyectos web. Adquirí experiencia en metodologías ágiles y colaboración en equipo.</p>
+        </div>
+    </section>
+
+    <section class="section-content">
+        <h2 class="section-title">Proyectos Destacados</h2>
+        <div class="project-item">
+            <h4>Aplicación de Gestión de Tiendas</h4>
+            <p>He desarrollado una aplicación de gestión de tiendas para dispositivos móviles, disponible en tiendas de aplicaciones. El proyecto incluyó la gestión de inventario, ventas y análisis de datos, utilizando tecnologías como React Native y bases de datos NoSQL para una escalabilidad óptima.</p>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
